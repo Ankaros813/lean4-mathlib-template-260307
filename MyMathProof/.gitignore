@@ -1,0 +1,9 @@
+.lake/
+.build/
+lake-packages/
+lake-manifest.json
+*.olean
+*.ilean
+*.trace
+.DS_Store
+Thumbs.db
